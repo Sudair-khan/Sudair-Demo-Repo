@@ -1,0 +1,6 @@
+﻿namespace Sudair.Data
+{
+    public class SalonDB
+    {
+    }
+}
